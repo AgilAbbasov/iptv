@@ -1,0 +1,89 @@
+#EXTM3U
+
+# Imam Hussain TV (Arabic)
+#EXTINF:-1 group-title="Islamic",Imam Hussain TV (AR)
+https://live.imamhussein.tv/live/imhussein/playlist.m3u8
+
+# Imam Hussain TV (Farsi)
+#EXTINF:-1 group-title="Islamic",Imam Hussain TV (FA)
+https://live.imamhussein.tv/live/imamhussainfa/playlist.m3u8
+
+# Karbala TV
+#EXTINF:-1 group-title="Islamic",Karbala TV
+https://stream.karbala-tv.net/live/karbala/playlist.m3u8
+
+# Imam Ali TV
+#EXTINF:-1 group-title="Islamic",Imam Ali TV
+https://stream.imamali.net/live/playlist.m3u8
+
+# Al Kawthar TV
+#EXTINF:-1 group-title="Islamic",Al Kawthar TV
+https://live.kawthartv.com/hls/kawthar.m3u8
+
+# Al Thaqlayn TV
+#EXTINF:-1 group-title="Islamic",Al Thaqlayn TV
+https://stream.thaqlain.tv/live/playlist.m3u8
+
+# Velayat TV
+#EXTINF:-1 group-title="Islamic",Velayat TV
+https://live.velayat.tv/hls/velayat.m3u8
+
+# IRIB Quran
+#EXTINF:-1 group-title="Islamic",IRIB Quran
+https://live.irib.ir/live/quran/playlist.m3u8
+
+# Al Ghadir TV
+#EXTINF:-1 group-title="Islamic",Al Ghadir TV
+https://ghadir.tv/live/playlist.m3u8
+
+# Waliasr TV
+#EXTINF:-1 group-title="Islamic",Waliasr TV
+https://live.waliasr.tv/hls/live.m3u8
+
+# Dua Channel
+#EXTINF:-1 group-title="Islamic",Dua Channel
+https://live.duachannel.tv/hls/playlist.m3u8
+
+# Al Wilayah TV (alternative)
+#EXTINF:-1 group-title="Islamic",Al Wilayah TV
+https://live.wilayah.tv/hls/playlist.m3u8
+
+# Hadi TV (main)
+#EXTINF:-1 group-title="Islamic",Hadi TV
+https://live.haditv.com/hls/stream.m3u8
+
+# Hadi TV 1
+#EXTINF:-1 group-title="Islamic",Hadi TV 1
+https://live.haditv.com/hls/hadi1.m3u8
+
+# Hadi TV 2
+#EXTINF:-1 group-title="Islamic",Hadi TV 2
+https://live.haditv.com/hls/hadi2.m3u8
+
+# Hadi TV 3
+#EXTINF:-1 group-title="Islamic",Hadi TV 3
+https://live.haditv.com/hls/hadi3.m3u8
+
+# Hadi TV 4
+#EXTINF:-1 group-title="Islamic",Hadi TV 4
+https://live.haditv.com/hls/hadi4.m3u8
+
+# Hadi TV 5
+#EXTINF:-1 group-title="Islamic",Hadi TV 5
+https://live.haditv.com/hls/hadi5.m3u8
+
+# Hadi TV 6
+#EXTINF:-1 group-title="Islamic",Hadi TV 6
+https://live.haditv.com/hls/hadi6.m3u8
+
+# Vilayat TV (alternative yazılış)
+#EXTINF:-1 group-title="Islamic",Vilayat TV
+https://live.velayat.tv/hls/velayat.m3u8
+
+# ON4 TV (tapılması çətin – backup link)
+#EXTINF:-1 group-title="Islamic",ON4 TV
+http://stream.on4tv.com/live/playlist.m3u8
+
+# Vilayet TV (backup)
+#EXTINF:-1 group-title="Islamic",Vilayet TV ALT
+http://vilayettv.ir/live/playlist.m3u8
